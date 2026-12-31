@@ -10,8 +10,8 @@ bookdown::gitbook:
         <li><a href="https://github.com/rstudio/bookdown" target="blank">Published with bookdown</a></li>
     toolbar:
       position: fixed
-    view : https://github.com/bcb420-2026/General_course_prep/blob/master/%s
-    history : https://github.com/bcb420-2026/General_course_prep/commit/master/%s
+    view : https://github.com/bcb420-2027/General_course_prep/blob/master/%s
+    history : https://github.com/bcb420-2027/General_course_prep/commit/master/%s
     download: ["epub"]
     new_session: no
 bookdown::epub_book: default

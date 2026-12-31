@@ -48,6 +48,7 @@ The principle is quite simple:
 
   * **If it's not your own, new idea, it has a source.**
   * **All sources must be referenced.**
+  * **AI is a source too.  See [Using AI in this course](#ai-policy).**
 ```
  
 ## How to reference
@@ -80,6 +81,7 @@ Some specific points to consider:
   * Code that you have translated from a different language must be referenced.
   * Code that you have jointly developed with a classmate must acknowledge the contribution.
   * Code that you have copied from a classmate's work on the Student Wiki must be referenced.
+  * Code that was written with AI must be referenced.
   * Code that is open source must be referenced.
   * Code that is in the public domain must be referenced. This one is particularly troublesome: some authors put their code into the public domain, and state that you are free to use it without any copyright restrictions and without need for acknowledgement. But this can give rise to a misunderstanding: it only refers to the legal status as far as reuse is concerned, **it says nothing about authorship**. Obviously: just because someone graciously allowed you to use their idea, that does not mean that you are the author.
  
