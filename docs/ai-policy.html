@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="" xml:lang="">
+<head>
+
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>Chapter 5 Using AI in this course | BCB420 - Computational System Biology</title>
+  <meta name="description" content="Prerequisite work for U of T course BCB420 - Computational System Biology" />
+  <meta name="generator" content="bookdown 0.48 and GitBook 2.6.7" />
+
+  <meta property="og:title" content="Chapter 5 Using AI in this course | BCB420 - Computational System Biology" />
+  <meta property="og:type" content="book" />
+  
+  <meta property="og:description" content="Prerequisite work for U of T course BCB420 - Computational System Biology" />
+  <meta name="github-repo" content="bcb420-2027/General_course_prep" />
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Chapter 5 Using AI in this course | BCB420 - Computational System Biology" />
+  
+  <meta name="twitter:description" content="Prerequisite work for U of T course BCB420 - Computational System Biology" />
+  
+
+<meta name="author" content="Main author: Boris Steipe; Modified: Ruth Isserlin" />
+
+
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  
+  
+<link rel="prev" href="plagiarism.html"/>
+<link rel="next" href="backup.html"/>
+<script src="libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/fuse.js@6.4.6/dist/fuse.min.js"></script>
+<link href="libs/gitbook-2.6.7/css/style.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-table.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-bookdown.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-highlight.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-search.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-fontsettings.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-clipboard.css" rel="stylesheet" />
+
+
+
+
+
+
+
+
+<link href="libs/anchor-sections-1.1.0/anchor-sections.css" rel="stylesheet" />
+<link href="libs/anchor-sections-1.1.0/anchor-sections-hash.css" rel="stylesheet" />
+<script src="libs/anchor-sections-1.1.0/anchor-sections.js"></script>
+
+
+<style type="text/css">
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+    color: #aaaaaa;
+  }
+pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+code span.at { color: #7d9029; } /* Attribute */
+code span.bn { color: #40a070; } /* BaseN */
+code span.bu { color: #008000; } /* BuiltIn */
+code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+code span.ch { color: #4070a0; } /* Char */
+code span.cn { color: #880000; } /* Constant */
+code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+code span.dt { color: #902000; } /* DataType */
+code span.dv { color: #40a070; } /* DecVal */
+code span.er { color: #ff0000; font-weight: bold; } /* Error */
+code span.ex { } /* Extension */
+code span.fl { color: #40a070; } /* Float */
+code span.fu { color: #06287e; } /* Function */
+code span.im { color: #008000; font-weight: bold; } /* Import */
+code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+code span.op { color: #666666; } /* Operator */
+code span.ot { color: #007020; } /* Other */
+code span.pp { color: #bc7a00; } /* Preprocessor */
+code span.sc { color: #4070a0; } /* SpecialChar */
+code span.ss { color: #bb6688; } /* SpecialString */
+code span.st { color: #4070a0; } /* String */
+code span.va { color: #19177c; } /* Variable */
+code span.vs { color: #4070a0; } /* VerbatimString */
+code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+</style>
+
+<style type="text/css">
+  
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+</style>
+
+<link rel="stylesheet" href="style.css" type="text/css" />
+</head>
+
+<body>
+
+
+
+  <div class="book without-animation with-summary font-size-2 font-family-1" data-basepath=".">
+
+    <div class="book-summary">
+      <nav role="navigation">
+
+<ul class="summary">
+<li><a href="./">Unit 1 - Bioinfo Prep</a></li>
+
+<li class="divider"></li>
+<li class="chapter" data-level="1" data-path="index.html"><a href="index.html"><i class="fa fa-check"></i><b>1</b> About</a>
+<ul>
+<li class="chapter" data-level="1.1" data-path="index.html"><a href="index.html#attributions"><i class="fa fa-check"></i><b>1.1</b> Attributions:</a></li>
+</ul></li>
+<li class="chapter" data-level="2" data-path="wiki.html"><a href="wiki.html"><i class="fa fa-check"></i><b>2</b> Wiki - Editing</a>
+<ul>
+<li class="chapter" data-level="2.1" data-path="wiki.html"><a href="wiki.html#overview"><i class="fa fa-check"></i><b>2.1</b> Overview</a>
+<ul>
+<li class="chapter" data-level="2.1.1" data-path="wiki.html"><a href="wiki.html#abstract"><i class="fa fa-check"></i><b>2.1.1</b> Abstract:</a></li>
+<li class="chapter" data-level="2.1.2" data-path="wiki.html"><a href="wiki.html#objectives"><i class="fa fa-check"></i><b>2.1.2</b> Objectives:</a></li>
+<li class="chapter" data-level="2.1.3" data-path="wiki.html"><a href="wiki.html#outcomes"><i class="fa fa-check"></i><b>2.1.3</b> Outcomes:</a></li>
+<li class="chapter" data-level="2.1.4" data-path="wiki.html"><a href="wiki.html#deliverables"><i class="fa fa-check"></i><b>2.1.4</b> Deliverables:</a></li>
+</ul></li>
+<li class="chapter" data-level="2.2" data-path="wiki.html"><a href="wiki.html#wiki-1"><i class="fa fa-check"></i><b>2.2</b> Wiki</a></li>
+<li class="chapter" data-level="2.3" data-path="wiki.html"><a href="wiki.html#task-1"><i class="fa fa-check"></i><b>2.3</b> Task 1</a></li>
+<li class="chapter" data-level="2.4" data-path="wiki.html"><a href="wiki.html#the-wiki-concept"><i class="fa fa-check"></i><b>2.4</b> The Wiki concept</a></li>
+<li class="chapter" data-level="2.5" data-path="wiki.html"><a href="wiki.html#editing-basics"><i class="fa fa-check"></i><b>2.5</b> Editing basics</a>
+<ul>
+<li class="chapter" data-level="2.5.1" data-path="wiki.html"><a href="wiki.html#start-editing"><i class="fa fa-check"></i><b>2.5.1</b> Start editing</a></li>
+<li class="chapter" data-level="2.5.2" data-path="wiki.html"><a href="wiki.html#preview-before-saving"><i class="fa fa-check"></i><b>2.5.2</b> Preview before saving</a></li>
+<li class="chapter" data-level="2.5.3" data-path="wiki.html"><a href="wiki.html#basic-text-formatting"><i class="fa fa-check"></i><b>2.5.3</b> Basic text formatting</a></li>
+<li class="chapter" data-level="2.5.4" data-path="wiki.html"><a href="wiki.html#other-special-characters-at-the-beginning-of-a-line-include"><i class="fa fa-check"></i><b>2.5.4</b> Other special characters at the beginning of a line include:</a></li>
+<li class="chapter" data-level="2.5.5" data-path="wiki.html"><a href="wiki.html#other-special-characters-at-the-beginning-of-a-line-include-1"><i class="fa fa-check"></i><b>2.5.5</b> Other special characters at the beginning of a line include:</a></li>
+<li class="chapter" data-level="2.5.6" data-path="wiki.html"><a href="wiki.html#you-can-use-html-tags-too-if-you-want.-some-useful-ways-to-use-html"><i class="fa fa-check"></i><b>2.5.6</b> You can use HTML tags, too, if you want. Some useful ways to use HTML:</a></li>
+<li class="chapter" data-level="2.5.7" data-path="wiki.html"><a href="wiki.html#links"><i class="fa fa-check"></i><b>2.5.7</b> Links</a></li>
+<li class="chapter" data-level="2.5.8" data-path="wiki.html"><a href="wiki.html#special-syntax"><i class="fa fa-check"></i><b>2.5.8</b> Special syntax</a></li>
+<li class="chapter" data-level="2.5.9" data-path="wiki.html"><a href="wiki.html#creating-a-new-page"><i class="fa fa-check"></i><b>2.5.9</b> Creating a new page</a></li>
+<li class="chapter" data-level="2.5.10" data-path="wiki.html"><a href="wiki.html#namespaces"><i class="fa fa-check"></i><b>2.5.10</b> Namespaces</a></li>
+<li class="chapter" data-level="2.5.11" data-path="wiki.html"><a href="wiki.html#categories"><i class="fa fa-check"></i><b>2.5.11</b> Categories</a></li>
+<li class="chapter" data-level="2.5.12" data-path="wiki.html"><a href="wiki.html#creating-a-new-section-or-subsection-on-a-page"><i class="fa fa-check"></i><b>2.5.12</b> Creating a new section or subsection on a page</a></li>
+<li class="chapter" data-level="2.5.13" data-path="wiki.html"><a href="wiki.html#edit-conflicts"><i class="fa fa-check"></i><b>2.5.13</b> Edit conflicts</a></li>
+<li class="chapter" data-level="2.5.14" data-path="wiki.html"><a href="wiki.html#reverting-pages-to-a-previous-state"><i class="fa fa-check"></i><b>2.5.14</b> Reverting pages to a previous state</a></li>
+</ul></li>
+<li class="chapter" data-level="2.6" data-path="wiki.html"><a href="wiki.html#the-user-space-and-subpages"><i class="fa fa-check"></i><b>2.6</b> The “User space” and subpages</a></li>
+<li class="chapter" data-level="2.7" data-path="wiki.html"><a href="wiki.html#copyright"><i class="fa fa-check"></i><b>2.7</b> Copyright</a></li>
+<li class="chapter" data-level="2.8" data-path="wiki.html"><a href="wiki.html#task-2"><i class="fa fa-check"></i><b>2.8</b> Task 2</a></li>
+<li class="chapter" data-level="2.9" data-path="wiki.html"><a href="wiki.html#self-evaluation"><i class="fa fa-check"></i><b>2.9</b> Self-evaluation</a></li>
+<li class="chapter" data-level="2.10" data-path="wiki.html"><a href="wiki.html#further-reading-links-and-resources"><i class="fa fa-check"></i><b>2.10</b> Further reading, links and resources</a>
+<ul>
+<li class="chapter" data-level="2.10.1" data-path="wiki.html"><a href="wiki.html#updated-revision-history"><i class="fa fa-check"></i><b>2.10.1</b> Updated Revision history</a></li>
+<li class="chapter" data-level="2.10.2" data-path="wiki.html"><a href="wiki.html#footnotes"><i class="fa fa-check"></i><b>2.10.2</b> Footnotes:</a></li>
+</ul></li>
+</ul></li>
+<li class="chapter" data-level="3" data-path="journal.html"><a href="journal.html"><i class="fa fa-check"></i><b>3</b> Your Course Journal</a>
+<ul>
+<li class="chapter" data-level="3.1" data-path="journal.html"><a href="journal.html#overview-1"><i class="fa fa-check"></i><b>3.1</b> Overview</a>
+<ul>
+<li class="chapter" data-level="3.1.1" data-path="journal.html"><a href="journal.html#abstract-1"><i class="fa fa-check"></i><b>3.1.1</b> Abstract:</a></li>
+<li class="chapter" data-level="3.1.2" data-path="journal.html"><a href="journal.html#objectives-1"><i class="fa fa-check"></i><b>3.1.2</b> Objectives:</a></li>
+<li class="chapter" data-level="3.1.3" data-path="journal.html"><a href="journal.html#outcomes-1"><i class="fa fa-check"></i><b>3.1.3</b> Outcomes:</a></li>
+<li class="chapter" data-level="3.1.4" data-path="journal.html"><a href="journal.html#deliverables-1"><i class="fa fa-check"></i><b>3.1.4</b> Deliverables:</a></li>
+<li class="chapter" data-level="3.1.5" data-path="journal.html"><a href="journal.html#prerequisites"><i class="fa fa-check"></i><b>3.1.5</b> Prerequisites:</a></li>
+</ul></li>
+<li class="chapter" data-level="3.2" data-path="journal.html"><a href="journal.html#header"><i class="fa fa-check"></i><b>3.2</b> Header</a></li>
+<li class="chapter" data-level="3.3" data-path="journal.html"><a href="journal.html#objective"><i class="fa fa-check"></i><b>3.3</b> Objective</a></li>
+<li class="chapter" data-level="3.4" data-path="journal.html"><a href="journal.html#estimate-duration"><i class="fa fa-check"></i><b>3.4</b> Estimate duration</a></li>
+<li class="chapter" data-level="3.5" data-path="journal.html"><a href="journal.html#what-to-document"><i class="fa fa-check"></i><b>3.5</b> What to document</a></li>
+<li class="chapter" data-level="3.6" data-path="journal.html"><a href="journal.html#conclusions"><i class="fa fa-check"></i><b>3.6</b> Conclusions</a></li>
+<li class="chapter" data-level="3.7" data-path="journal.html"><a href="journal.html#outlook-for-the-next-tasks"><i class="fa fa-check"></i><b>3.7</b> Outlook for the next tasks</a></li>
+<li class="chapter" data-level="3.8" data-path="journal.html"><a href="journal.html#cross-references"><i class="fa fa-check"></i><b>3.8</b> Cross references</a></li>
+<li class="chapter" data-level="3.9" data-path="journal.html"><a href="journal.html#media"><i class="fa fa-check"></i><b>3.9</b> Media</a>
+<ul>
+<li class="chapter" data-level="3.9.1" data-path="journal.html"><a href="journal.html#images"><i class="fa fa-check"></i><b>3.9.1</b> Images</a></li>
+<li class="chapter" data-level="3.9.2" data-path="journal.html"><a href="journal.html#image-dimensions-and-resolution"><i class="fa fa-check"></i><b>3.9.2</b> Image dimensions and resolution</a></li>
+<li class="chapter" data-level="3.9.3" data-path="journal.html"><a href="journal.html#preparation-of-stereo-views"><i class="fa fa-check"></i><b>3.9.3</b> Preparation of stereo views</a></li>
+<li class="chapter" data-level="3.9.4" data-path="journal.html"><a href="journal.html#code"><i class="fa fa-check"></i><b>3.9.4</b> Code</a></li>
+</ul></li>
+<li class="chapter" data-level="3.10" data-path="journal.html"><a href="journal.html#wikitext-template"><i class="fa fa-check"></i><b>3.10</b> Wikitext Template</a></li>
+<li class="chapter" data-level="3.11" data-path="journal.html"><a href="journal.html#self-evaluation-1"><i class="fa fa-check"></i><b>3.11</b> Self-evaluation</a></li>
+<li class="chapter" data-level="3.12" data-path="journal.html"><a href="journal.html#further-reading-links-and-resources-1"><i class="fa fa-check"></i><b>3.12</b> Further reading, links and resources</a>
+<ul>
+<li class="chapter" data-level="3.12.1" data-path="journal.html"><a href="journal.html#updated-revision-history-1"><i class="fa fa-check"></i><b>3.12.1</b> Updated Revision history</a></li>
+</ul></li>
+</ul></li>
+<li class="chapter" data-level="4" data-path="plagiarism.html"><a href="plagiarism.html"><i class="fa fa-check"></i><b>4</b> Plagiarism and academic integrity</a>
+<ul>
+<li class="chapter" data-level="4.1" data-path="plagiarism.html"><a href="plagiarism.html#overview-2"><i class="fa fa-check"></i><b>4.1</b> Overview</a>
+<ul>
+<li class="chapter" data-level="4.1.1" data-path="plagiarism.html"><a href="plagiarism.html#abstract-2"><i class="fa fa-check"></i><b>4.1.1</b> Abstract:</a></li>
+<li class="chapter" data-level="4.1.2" data-path="plagiarism.html"><a href="plagiarism.html#objectives-2"><i class="fa fa-check"></i><b>4.1.2</b> Objectives:</a></li>
+<li class="chapter" data-level="4.1.3" data-path="plagiarism.html"><a href="plagiarism.html#outcomes-2"><i class="fa fa-check"></i><b>4.1.3</b> Outcomes:</a></li>
+<li class="chapter" data-level="4.1.4" data-path="plagiarism.html"><a href="plagiarism.html#deliverables-2"><i class="fa fa-check"></i><b>4.1.4</b> Deliverables:</a></li>
+</ul></li>
+<li class="chapter" data-level="4.2" data-path="plagiarism.html"><a href="plagiarism.html#plagarism"><i class="fa fa-check"></i><b>4.2</b> Plagarism</a></li>
+<li class="chapter" data-level="4.3" data-path="plagiarism.html"><a href="plagiarism.html#how-to-reference"><i class="fa fa-check"></i><b>4.3</b> How to reference</a></li>
+<li class="chapter" data-level="4.4" data-path="plagiarism.html"><a href="plagiarism.html#when-and-what-to-reference"><i class="fa fa-check"></i><b>4.4</b> When and what to reference</a></li>
+<li class="chapter" data-level="4.5" data-path="plagiarism.html"><a href="plagiarism.html#reusing-previous-material"><i class="fa fa-check"></i><b>4.5</b> Reusing previous material</a></li>
+<li class="chapter" data-level="4.6" data-path="plagiarism.html"><a href="plagiarism.html#adjusting-results"><i class="fa fa-check"></i><b>4.6</b> “Adjusting” results</a></li>
+<li class="chapter" data-level="4.7" data-path="plagiarism.html"><a href="plagiarism.html#a-final-note"><i class="fa fa-check"></i><b>4.7</b> A final note</a>
+<ul>
+<li class="chapter" data-level="4.7.1" data-path="plagiarism.html"><a href="plagiarism.html#updated-revision-history-2"><i class="fa fa-check"></i><b>4.7.1</b> Updated Revision history</a></li>
+<li class="chapter" data-level="4.7.2" data-path="plagiarism.html"><a href="plagiarism.html#footnotes-1"><i class="fa fa-check"></i><b>4.7.2</b> Footnotes:</a></li>
+</ul></li>
+</ul></li>
+<li class="chapter" data-level="5" data-path="ai-policy.html"><a href="ai-policy.html"><i class="fa fa-check"></i><b>5</b> Using AI in this course</a>
+<ul>
+<li class="chapter" data-level="5.1" data-path="ai-policy.html"><a href="ai-policy.html#overview-3"><i class="fa fa-check"></i><b>5.1</b> Overview</a>
+<ul>
+<li class="chapter" data-level="5.1.1" data-path="ai-policy.html"><a href="ai-policy.html#abstract-3"><i class="fa fa-check"></i><b>5.1.1</b> Abstract:</a></li>
+<li class="chapter" data-level="5.1.2" data-path="ai-policy.html"><a href="ai-policy.html#objectives-3"><i class="fa fa-check"></i><b>5.1.2</b> Objectives:</a></li>
+<li class="chapter" data-level="5.1.3" data-path="ai-policy.html"><a href="ai-policy.html#outcomes-3"><i class="fa fa-check"></i><b>5.1.3</b> Outcomes:</a></li>
+<li class="chapter" data-level="5.1.4" data-path="ai-policy.html"><a href="ai-policy.html#deliverables-3"><i class="fa fa-check"></i><b>5.1.4</b> Deliverables:</a></li>
+</ul></li>
+<li class="chapter" data-level="5.2" data-path="ai-policy.html"><a href="ai-policy.html#the-policy"><i class="fa fa-check"></i><b>5.2</b> The policy</a></li>
+<li class="chapter" data-level="5.3" data-path="ai-policy.html"><a href="ai-policy.html#what-is-allowed"><i class="fa fa-check"></i><b>5.3</b> What is allowed</a></li>
+<li class="chapter" data-level="5.4" data-path="ai-policy.html"><a href="ai-policy.html#how-to-disclose-it"><i class="fa fa-check"></i><b>5.4</b> How to disclose it</a></li>
+<li class="chapter" data-level="5.5" data-path="ai-policy.html"><a href="ai-policy.html#what-to-check"><i class="fa fa-check"></i><b>5.5</b> What to check</a></li>
+<li class="chapter" data-level="5.6" data-path="ai-policy.html"><a href="ai-policy.html#what-not-to-give-to-ai"><i class="fa fa-check"></i><b>5.6</b> What not to give to AI</a></li>
+<li class="chapter" data-level="5.7" data-path="ai-policy.html"><a href="ai-policy.html#if-something-isnt-clear-in-your-work"><i class="fa fa-check"></i><b>5.7</b> If something isn’t clear in your work</a></li>
+<li class="chapter" data-level="5.8" data-path="ai-policy.html"><a href="ai-policy.html#task-3"><i class="fa fa-check"></i><b>5.8</b> Task 3</a></li>
+<li class="chapter" data-level="5.9" data-path="ai-policy.html"><a href="ai-policy.html#self-evaluation-2"><i class="fa fa-check"></i><b>5.9</b> Self-evaluation</a></li>
+<li class="chapter" data-level="5.10" data-path="ai-policy.html"><a href="ai-policy.html#further-reading-links-and-resources-2"><i class="fa fa-check"></i><b>5.10</b> Further reading, links and resources</a></li>
+</ul></li>
+<li class="chapter" data-level="6" data-path="backup.html"><a href="backup.html"><i class="fa fa-check"></i><b>6</b> Data Backup Best Practice</a>
+<ul>
+<li class="chapter" data-level="6.1" data-path="backup.html"><a href="backup.html#overview-4"><i class="fa fa-check"></i><b>6.1</b> Overview</a>
+<ul>
+<li class="chapter" data-level="6.1.1" data-path="backup.html"><a href="backup.html#abstract-4"><i class="fa fa-check"></i><b>6.1.1</b> Abstract:</a></li>
+<li class="chapter" data-level="6.1.2" data-path="backup.html"><a href="backup.html#objectives-4"><i class="fa fa-check"></i><b>6.1.2</b> Objectives:</a></li>
+<li class="chapter" data-level="6.1.3" data-path="backup.html"><a href="backup.html#outcomes-4"><i class="fa fa-check"></i><b>6.1.3</b> Outcomes:</a></li>
+<li class="chapter" data-level="6.1.4" data-path="backup.html"><a href="backup.html#deliverables-4"><i class="fa fa-check"></i><b>6.1.4</b> Deliverables:</a></li>
+</ul></li>
+<li class="chapter" data-level="6.2" data-path="backup.html"><a href="backup.html#data-backups"><i class="fa fa-check"></i><b>6.2</b> Data backups</a></li>
+<li class="chapter" data-level="6.3" data-path="backup.html"><a href="backup.html#task-4"><i class="fa fa-check"></i><b>6.3</b> Task 4</a></li>
+<li class="chapter" data-level="6.4" data-path="backup.html"><a href="backup.html#task-5"><i class="fa fa-check"></i><b>6.4</b> Task 5</a></li>
+<li class="chapter" data-level="6.5" data-path="backup.html"><a href="backup.html#self-evaluation-3"><i class="fa fa-check"></i><b>6.5</b> Self-evaluation</a></li>
+<li class="chapter" data-level="6.6" data-path="backup.html"><a href="backup.html#notes"><i class="fa fa-check"></i><b>6.6</b> Notes</a></li>
+<li class="chapter" data-level="6.7" data-path="backup.html"><a href="backup.html#further-reading-links-and-resources-3"><i class="fa fa-check"></i><b>6.7</b> Further reading, links and resources</a>
+<ul>
+<li class="chapter" data-level="6.7.1" data-path="backup.html"><a href="backup.html#updated-revision-history-3"><i class="fa fa-check"></i><b>6.7.1</b> Updated Revision history</a></li>
+</ul></li>
+</ul></li>
+<li class="chapter" data-level="7" data-path="netiquette---network-etiquette.html"><a href="netiquette---network-etiquette.html"><i class="fa fa-check"></i><b>7</b> Netiquette - (Network Etiquette)</a>
+<ul>
+<li class="chapter" data-level="7.1" data-path="netiquette---network-etiquette.html"><a href="netiquette---network-etiquette.html#overview-5"><i class="fa fa-check"></i><b>7.1</b> Overview</a>
+<ul>
+<li class="chapter" data-level="7.1.1" data-path="netiquette---network-etiquette.html"><a href="netiquette---network-etiquette.html#abstract-5"><i class="fa fa-check"></i><b>7.1.1</b> Abstract:</a></li>
+<li class="chapter" data-level="7.1.2" data-path="netiquette---network-etiquette.html"><a href="netiquette---network-etiquette.html#objectives-5"><i class="fa fa-check"></i><b>7.1.2</b> Objectives:</a></li>
+<li class="chapter" data-level="7.1.3" data-path="netiquette---network-etiquette.html"><a href="netiquette---network-etiquette.html#outcomes-5"><i class="fa fa-check"></i><b>7.1.3</b> Outcomes:</a></li>
+<li class="chapter" data-level="7.1.4" data-path="netiquette---network-etiquette.html"><a href="netiquette---network-etiquette.html#deliverables-5"><i class="fa fa-check"></i><b>7.1.4</b> Deliverables:</a></li>
+</ul></li>
+<li class="chapter" data-level="7.2" data-path="netiquette---network-etiquette.html"><a href="netiquette---network-etiquette.html#be-kind"><i class="fa fa-check"></i><b>7.2</b> Be kind</a></li>
+<li class="chapter" data-level="7.3" data-path="netiquette---network-etiquette.html"><a href="netiquette---network-etiquette.html#pay-attention-who-you-reply-to"><i class="fa fa-check"></i><b>7.3</b> Pay attention who you reply to</a></li>
+<li class="chapter" data-level="7.4" data-path="netiquette---network-etiquette.html"><a href="netiquette---network-etiquette.html#use-informative-subject-lines"><i class="fa fa-check"></i><b>7.4</b> Use informative subject lines</a></li>
+<li class="chapter" data-level="7.5" data-path="netiquette---network-etiquette.html"><a href="netiquette---network-etiquette.html#dont-hijack-threads"><i class="fa fa-check"></i><b>7.5</b> Don’t hijack threads</a></li>
+<li class="chapter" data-level="7.6" data-path="netiquette---network-etiquette.html"><a href="netiquette---network-etiquette.html#follow-the-discussion"><i class="fa fa-check"></i><b>7.6</b> Follow the discussion</a></li>
+<li class="chapter" data-level="7.7" data-path="netiquette---network-etiquette.html"><a href="netiquette---network-etiquette.html#describe-problems-clearly"><i class="fa fa-check"></i><b>7.7</b> Describe problems clearly</a></li>
+<li class="chapter" data-level="7.8" data-path="netiquette---network-etiquette.html"><a href="netiquette---network-etiquette.html#avoid-screenshots"><i class="fa fa-check"></i><b>7.8</b> Avoid screenshots</a></li>
+<li class="chapter" data-level="7.9" data-path="netiquette---network-etiquette.html"><a href="netiquette---network-etiquette.html#show-us-that-youve-done-your-homework"><i class="fa fa-check"></i><b>7.9</b> Show us that you’ve done your homework</a></li>
+<li class="chapter" data-level="7.10" data-path="netiquette---network-etiquette.html"><a href="netiquette---network-etiquette.html#use-mixed-case-and-write-full-words"><i class="fa fa-check"></i><b>7.10</b> Use mixed case and write full words</a></li>
+<li class="chapter" data-level="7.11" data-path="netiquette---network-etiquette.html"><a href="netiquette---network-etiquette.html#dont-troll"><i class="fa fa-check"></i><b>7.11</b> Don’t Troll</a></li>
+<li class="chapter" data-level="7.12" data-path="netiquette---network-etiquette.html"><a href="netiquette---network-etiquette.html#no-need-to-directly-address-someone"><i class="fa fa-check"></i><b>7.12</b> No need to directly address someone</a></li>
+<li class="chapter" data-level="7.13" data-path="netiquette---network-etiquette.html"><a href="netiquette---network-etiquette.html#resolve-when-done"><i class="fa fa-check"></i><b>7.13</b> Resolve when done</a></li>
+<li class="chapter" data-level="7.14" data-path="netiquette---network-etiquette.html"><a href="netiquette---network-etiquette.html#self-evaluation-4"><i class="fa fa-check"></i><b>7.14</b> Self-evaluation</a></li>
+<li class="chapter" data-level="7.15" data-path="netiquette---network-etiquette.html"><a href="netiquette---network-etiquette.html#further-reading-links-and-resources-4"><i class="fa fa-check"></i><b>7.15</b> Further reading, links and resources</a>
+<ul>
+<li class="chapter" data-level="7.15.1" data-path="netiquette---network-etiquette.html"><a href="netiquette---network-etiquette.html#updated-revision-history-4"><i class="fa fa-check"></i><b>7.15.1</b> Updated Revision history</a></li>
+<li class="chapter" data-level="7.15.2" data-path="netiquette---network-etiquette.html"><a href="netiquette---network-etiquette.html#footnotes-2"><i class="fa fa-check"></i><b>7.15.2</b> Footnotes:</a></li>
+</ul></li>
+</ul></li>
+<li class="chapter" data-level="8" data-path="technial_questions.html"><a href="technial_questions.html"><i class="fa fa-check"></i><b>8</b> Technical Questions</a>
+<ul>
+<li class="chapter" data-level="8.1" data-path="technial_questions.html"><a href="technial_questions.html#overview-6"><i class="fa fa-check"></i><b>8.1</b> Overview</a>
+<ul>
+<li class="chapter" data-level="8.1.1" data-path="technial_questions.html"><a href="technial_questions.html#abstract-6"><i class="fa fa-check"></i><b>8.1.1</b> Abstract:</a></li>
+<li class="chapter" data-level="8.1.2" data-path="technial_questions.html"><a href="technial_questions.html#objectives-6"><i class="fa fa-check"></i><b>8.1.2</b> Objectives:</a></li>
+<li class="chapter" data-level="8.1.3" data-path="technial_questions.html"><a href="technial_questions.html#outcomes-6"><i class="fa fa-check"></i><b>8.1.3</b> Outcomes:</a></li>
+<li class="chapter" data-level="8.1.4" data-path="technial_questions.html"><a href="technial_questions.html#deliverables-6"><i class="fa fa-check"></i><b>8.1.4</b> Deliverables:</a></li>
+<li class="chapter" data-level="8.1.5" data-path="technial_questions.html"><a href="technial_questions.html#prerequisites-1"><i class="fa fa-check"></i><b>8.1.5</b> Prerequisites:</a></li>
+</ul></li>
+<li class="chapter" data-level="8.2" data-path="technial_questions.html"><a href="technial_questions.html#task-6"><i class="fa fa-check"></i><b>8.2</b> Task 6</a></li>
+<li class="chapter" data-level="8.3" data-path="technial_questions.html"><a href="technial_questions.html#self-evaluation-5"><i class="fa fa-check"></i><b>8.3</b> Self-evaluation</a></li>
+<li class="chapter" data-level="8.4" data-path="technial_questions.html"><a href="technial_questions.html#further-reading-links-and-resources-5"><i class="fa fa-check"></i><b>8.4</b> Further reading, links and resources</a>
+<ul>
+<li class="chapter" data-level="8.4.1" data-path="technial_questions.html"><a href="technial_questions.html#updated-revision-history-5"><i class="fa fa-check"></i><b>8.4.1</b> Updated Revision history</a></li>
+</ul></li>
+</ul></li>
+<li class="chapter" data-level="9" data-path="information-sources-for-bioinformatics.html"><a href="information-sources-for-bioinformatics.html"><i class="fa fa-check"></i><b>9</b> Information Sources for Bioinformatics</a>
+<ul>
+<li class="chapter" data-level="9.1" data-path="information-sources-for-bioinformatics.html"><a href="information-sources-for-bioinformatics.html#overview-7"><i class="fa fa-check"></i><b>9.1</b> Overview</a>
+<ul>
+<li class="chapter" data-level="9.1.1" data-path="information-sources-for-bioinformatics.html"><a href="information-sources-for-bioinformatics.html#abstract-7"><i class="fa fa-check"></i><b>9.1.1</b> Abstract:</a></li>
+<li class="chapter" data-level="9.1.2" data-path="information-sources-for-bioinformatics.html"><a href="information-sources-for-bioinformatics.html#deliverables-7"><i class="fa fa-check"></i><b>9.1.2</b> Deliverables:</a></li>
+</ul></li>
+<li class="chapter" data-level="9.2" data-path="information-sources-for-bioinformatics.html"><a href="information-sources-for-bioinformatics.html#task-7"><i class="fa fa-check"></i><b>9.2</b> Task 7</a></li>
+<li class="chapter" data-level="9.3" data-path="information-sources-for-bioinformatics.html"><a href="information-sources-for-bioinformatics.html#journals"><i class="fa fa-check"></i><b>9.3</b> Journals</a></li>
+<li class="chapter" data-level="9.4" data-path="information-sources-for-bioinformatics.html"><a href="information-sources-for-bioinformatics.html#task-8"><i class="fa fa-check"></i><b>9.4</b> Task 8</a></li>
+<li class="chapter" data-level="9.5" data-path="information-sources-for-bioinformatics.html"><a href="information-sources-for-bioinformatics.html#forums"><i class="fa fa-check"></i><b>9.5</b> Forums</a></li>
+<li class="chapter" data-level="9.6" data-path="information-sources-for-bioinformatics.html"><a href="information-sources-for-bioinformatics.html#task-9"><i class="fa fa-check"></i><b>9.6</b> Task 9</a></li>
+<li class="chapter" data-level="9.7" data-path="information-sources-for-bioinformatics.html"><a href="information-sources-for-bioinformatics.html#self-evaluation-6"><i class="fa fa-check"></i><b>9.7</b> Self-evaluation</a></li>
+<li class="chapter" data-level="9.8" data-path="information-sources-for-bioinformatics.html"><a href="information-sources-for-bioinformatics.html#further-reading-links-and-resources-6"><i class="fa fa-check"></i><b>9.8</b> Further reading, links and resources</a>
+<ul>
+<li class="chapter" data-level="9.8.1" data-path="information-sources-for-bioinformatics.html"><a href="information-sources-for-bioinformatics.html#updated-revision-history-6"><i class="fa fa-check"></i><b>9.8.1</b> Updated Revision history</a></li>
+</ul></li>
+</ul></li>
+<li class="divider"></li>
+<li><a href="https://github.com/rstudio/bookdown" target="blank">Published with bookdown</a></li>
+
+</ul>
+
+      </nav>
+    </div>
+
+    <div class="book-body">
+      <div class="body-inner">
+        <div class="book-header" role="navigation">
+          <h1>
+            <i class="fa fa-circle-o-notch fa-spin"></i><a href="./">BCB420 - Computational System Biology</a>
+          </h1>
+        </div>
+
+        <div class="page-wrapper" tabindex="-1" role="main">
+          <div class="page-inner">
+
+            <section class="normal" id="section-">
+<div id="ai-policy" class="section level1 hasAnchor" number="5">
+<h1><span class="header-section-number">Chapter 5</span> Using AI in this course<a href="ai-policy.html#ai-policy" class="anchor-section" aria-label="Anchor link to header"></a></h1>
+<p>(What you can use AI for, what you can’t use it for, and how to tell us about it)</p>
+<div id="overview-3" class="section level2 hasAnchor" number="5.1">
+<h2><span class="header-section-number">5.1</span> Overview<a href="ai-policy.html#overview-3" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<div id="abstract-3" class="section level3 hasAnchor" number="5.1.1">
+<h3><span class="header-section-number">5.1.1</span> Abstract:<a href="ai-policy.html#abstract-3" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>You can use AI in this course, but not for everything. AI is good at writing code, and it is also good at writing code that runs and gives you the wrong answer. In this course you learn to tell the difference.</p>
+</div>
+<div id="objectives-3" class="section level3 hasAnchor" number="5.1.2">
+<h3><span class="header-section-number">5.1.2</span> Objectives:<a href="ai-policy.html#objectives-3" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>This unit will:</p>
+<ul>
+<li>define when you can and can’t use AI in this course;</li>
+<li>show you how to disclose it;</li>
+<li>show you what to check before you use something that AI gave you.</li>
+</ul>
+</div>
+<div id="outcomes-3" class="section level3 hasAnchor" number="5.1.3">
+<h3><span class="header-section-number">5.1.3</span> Outcomes:<a href="ai-policy.html#outcomes-3" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>After working through this unit you:</p>
+<ul>
+<li>know what is allowed for each part of the course;</li>
+<li>can write an AI statement for your assignments and your journal;</li>
+<li>know what you are responsible for.</li>
+</ul>
+</div>
+<div id="deliverables-3" class="section level3 hasAnchor" number="5.1.4">
+<h3><span class="header-section-number">5.1.4</span> Deliverables:<a href="ai-policy.html#deliverables-3" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p><strong>Journal</strong>: Do the task at the end of this unit and add it to your Course Journal.</p>
+</div>
+</div>
+<div id="the-policy" class="section level2 hasAnchor" number="5.2">
+<h2><span class="header-section-number">5.2</span> The policy<a href="ai-policy.html#the-policy" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>AI means any tool that generates text, code or images for you. For example ChatGPT, Claude, Gemini, Microsoft Copilot, or the assistant in your code editor.</p>
+<div class="rmd-caution">
+<p>
+<strong>AI policy for this course:</strong>
+</p>
+<ul>
+<li>
+<strong>You can use AI, except where it says that you
+can’t.</strong>
+</li>
+<li>
+<strong>Tell us when you used it, and what for.</strong>
+</li>
+<li>
+<strong>You are responsible for everything that you hand in. If you
+can’t explain it, don’t hand it in.</strong>
+</li>
+</ul>
+</div>
+<p>You don’t have to use AI. You can get full marks without it, and you never have to pay for a tool.</p>
+</div>
+<div id="what-is-allowed" class="section level2 hasAnchor" number="5.3">
+<h2><span class="header-section-number">5.3</span> What is allowed<a href="ai-policy.html#what-is-allowed" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<table>
+<colgroup>
+<col width="58%" />
+<col width="41%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th align="left">Part of the course</th>
+<th align="left">Can I use AI?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td align="left"><strong>Quiz</strong></td>
+<td align="left"><strong>No.</strong> You can use AI to practise before the quiz.</td>
+</tr>
+<tr class="even">
+<td align="left"><strong>In class: your prediction</strong></td>
+<td align="left"><strong>No.</strong> It has to be your own idea.</td>
+</tr>
+<tr class="odd">
+<td align="left"><strong>In class: running the analysis, and find the flaw</strong></td>
+<td align="left"><strong>Yes.</strong> Check what it tells you before you say it.</td>
+</tr>
+<tr class="even">
+<td align="left"><strong>Exercises: code</strong></td>
+<td align="left"><strong>Yes.</strong> Disclose it. You have to be able to explain every line.</td>
+</tr>
+<tr class="odd">
+<td align="left"><strong>Exercises: your answers</strong></td>
+<td align="left"><strong>Not to write them.</strong> If you copy the answer you don’t find out what you didn’t understand.</td>
+</tr>
+<tr class="even">
+<td align="left"><strong>Assignments: code</strong></td>
+<td align="left"><strong>Yes.</strong> Disclose it. You have to be able to explain every line.</td>
+</tr>
+<tr class="odd">
+<td align="left"><strong>Assignments: finding a dataset or papers</strong></td>
+<td align="left"><strong>Yes</strong>, for ideas. Open the GEO record and the paper yourself and check that they say what AI told you.</td>
+</tr>
+<tr class="even">
+<td align="left"><strong>Assignments: your decisions and your interpretation</strong></td>
+<td align="left"><strong>Not to write them.</strong> Why you chose a cutoff or a model, and what your results mean, has to come from you. You can use AI to ask questions and to correct your grammar.</td>
+</tr>
+<tr class="odd">
+<td align="left"><strong>Journal and insights</strong></td>
+<td align="left"><strong>Not to write them.</strong> This is the record of what you did and what you thought. You can use AI to correct your grammar.</td>
+</tr>
+</tbody>
+</table>
+<p>If you aren’t sure, ask before you hand it in.</p>
+</div>
+<div id="how-to-disclose-it" class="section level2 hasAnchor" number="5.4">
+<h2><span class="header-section-number">5.4</span> How to disclose it<a href="ai-policy.html#how-to-disclose-it" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>This is part of the <a href="plagiarism.html#plagiarism">Full Disclosure Policy</a>. AI is a source, so it needs a reference.</p>
+<p><strong>In your code</strong>, add a comment where you used it:</p>
+<div class="sourceCode" id="cb5"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb5-1"><a href="ai-policy.html#cb5-1" tabindex="-1"></a><span class="co"># Written with Copilot (January 20, 2027).  I changed the filter from 1 to 3 samples,</span></span>
+<span id="cb5-2"><a href="ai-policy.html#cb5-2" tabindex="-1"></a><span class="co"># because my smallest group has 3 samples.</span></span>
+<span id="cb5-3"><a href="ai-policy.html#cb5-3" tabindex="-1"></a>keep <span class="ot">&lt;-</span> <span class="fu">rowSums</span>(<span class="fu">cpm</span>(counts) <span class="sc">&gt;</span> <span class="dv">1</span>) <span class="sc">&gt;=</span> <span class="dv">3</span></span></code></pre></div>
+<p><strong>At the end of every assignment</strong>, add a section called <em>AI statement</em>:</p>
+<ul>
+<li>which tool you used, and when;</li>
+<li>what you used it for;</li>
+<li>what you changed, or what it got wrong;</li>
+<li>how you checked it.</li>
+</ul>
+<p>For example:</p>
+<blockquote>
+<p>I used Microsoft Copilot on February 2 to write the code for the density plot and to explain an error message from biomaRt. It used a biomaRt attribute that doesn’t exist, so I looked up the right one with listAttributes(). I checked the plot by comparing the medians to summary().</p>
+</blockquote>
+<p>If you didn’t use AI, write “I didn’t use AI for this assignment.”</p>
+<p>Save your prompts and the answers until you have your final mark. I might ask to see them.</p>
+<p>You don’t have to disclose a spelling or grammar checker, or a normal web search.</p>
+<p>AI is not a reference for a scientific fact. Find the paper or the database, read it, and cite that.</p>
+</div>
+<div id="what-to-check" class="section level2 hasAnchor" number="5.5">
+<h2><span class="header-section-number">5.5</span> What to check<a href="ai-policy.html#what-to-check" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<ul>
+<li><strong>References</strong>: does the paper exist, and does it say that? AI invents references that look real.</li>
+<li><strong>Accession numbers and gene identifiers</strong>: look them up.</li>
+<li><strong>Functions and arguments</strong>: are they in the help page? Do they belong to the version of the package that you are using?</li>
+<li><strong>The method</strong>: is it right for your data? For example, does it need raw counts?</li>
+<li><strong>The direction</strong>: which group is the reference?</li>
+<li><strong>The number of genes and samples</strong>: did you lose any?</li>
+</ul>
+<p>Asking a second AI is not a check.</p>
+</div>
+<div id="what-not-to-give-to-ai" class="section level2 hasAnchor" number="5.6">
+<h2><span class="header-section-number">5.6</span> What not to give to AI<a href="ai-policy.html#what-not-to-give-to-ai" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<ul>
+<li>the work of another student, or their notes;</li>
+<li>the quiz questions;</li>
+<li>data that isn’t public, for example controlled-access patient data;</li>
+<li>passwords, tokens or keys;</li>
+<li>lecture slides or other course material, unless the tool is protected by U of T.</li>
+</ul>
+<p>When you log in to Microsoft Copilot with your U of T account you get the protected version. Most of the other tools haven’t been checked for privacy and security by U of T.</p>
+</div>
+<div id="if-something-isnt-clear-in-your-work" class="section level2 hasAnchor" number="5.7">
+<h2><span class="header-section-number">5.7</span> If something isn’t clear in your work<a href="ai-policy.html#if-something-isnt-clear-in-your-work" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>I might ask you to explain a part of your assignment to me: why you chose a step, what a line of code does, or what would happen if you changed it. This is a normal part of the course, and it doesn’t mean that you did something wrong.</p>
+<p>I won’t use AI detectors. They make mistakes.</p>
+<p>If you use AI where it isn’t allowed, or you don’t disclose it, it may be treated as an academic offence under the <a href="https://governingcouncil.utoronto.ca/secretariat/policies/code-behaviour-academic-matters-july-1-2019">Code of Behaviour on Academic Matters</a>. If you forgot to disclose it, tell me as soon as you notice.</p>
+</div>
+<div id="task-3" class="section level2 hasAnchor" number="5.8">
+<h2><span class="header-section-number">5.8</span> Task 3<a href="ai-policy.html#task-3" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<div class="rmd-task">
+<ul>
+<li>
+Pick something from R that you know well.
+</li>
+<li>
+Ask an AI tool to write the code for it, and to explain it. (If you
+don’t want to use AI, use an answer from a website.)
+</li>
+<li>
+Find one thing that is wrong, missing, or that you would do
+differently. How did you check it?
+</li>
+<li>
+Write it down in your Course Journal, together with your first AI
+statement.
+</li>
+</ul>
+</div>
+</div>
+<div id="self-evaluation-2" class="section level2 hasAnchor" number="5.9">
+<h2><span class="header-section-number">5.9</span> Self-evaluation<a href="ai-policy.html#self-evaluation-2" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<ul>
+<li>Question 1: AI wrote your code for the normalization, and it works. What do you have to do before you hand it in?<a href="#fn7" class="footnote-ref" id="fnref7"><sup>7</sup></a></li>
+<li>Question 2: AI gives you a perfect paragraph about what your results mean, with three references. Can you use it?<a href="#fn8" class="footnote-ref" id="fnref8"><sup>8</sup></a></li>
+<li>Question 3: Can you use AI to make practice questions for the quiz?<a href="#fn9" class="footnote-ref" id="fnref9"><sup>9</sup></a></li>
+</ul>
+</div>
+<div id="further-reading-links-and-resources-2" class="section level2 hasAnchor" number="5.10">
+<h2><span class="header-section-number">5.10</span> Further reading, links and resources<a href="ai-policy.html#further-reading-links-and-resources-2" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<ul>
+<li><a href="https://www.vptl.utoronto.ca/?p=19012">Generative AI in the classroom, U of T</a></li>
+<li><a href="plagiarism.html#plagiarism">Plagiarism and academic integrity</a></li>
+</ul>
+<p><strong>If in doubt, ask!</strong><br>
+If anything about this policy is not clear to you, ask before you hand in your work. Post your question as an issue on the Student wiki, because others are likely to have the same question. Or send me an email.</p>
+
+</div>
+</div>
+<div class="footnotes">
+<hr />
+<ol start="7">
+<li id="fn7"><p>Understand every line, check that the method is right for your data, add a comment to the code, and add it to your AI statement.<a href="ai-policy.html#fnref7" class="footnote-back">↩︎</a></p></li>
+<li id="fn8"><p>No. The interpretation has to be your own. You can look up the references, and if they exist and they are useful, read them and cite them.<a href="ai-policy.html#fnref8" class="footnote-back">↩︎</a></p></li>
+<li id="fn9"><p>Yes. Check the answers, because AI can get them wrong.<a href="ai-policy.html#fnref9" class="footnote-back">↩︎</a></p></li>
+</ol>
+</div>
+            </section>
+
+          </div>
+        </div>
+      </div>
+<a href="plagiarism.html" class="navigation navigation-prev " aria-label="Previous page"><i class="fa fa-angle-left"></i></a>
+<a href="backup.html" class="navigation navigation-next " aria-label="Next page"><i class="fa fa-angle-right"></i></a>
+    </div>
+  </div>
+<script src="libs/gitbook-2.6.7/js/app.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/clipboard.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-search.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-sharing.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-fontsettings.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-bookdown.js"></script>
+<script src="libs/gitbook-2.6.7/js/jquery.highlight.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-clipboard.js"></script>
+<script>
+gitbook.require(["gitbook"], function(gitbook) {
+gitbook.start({
+  "sharing": {
+    "github": false,
+    "facebook": true,
+    "twitter": true,
+    "linkedin": false,
+    "weibo": false,
+    "instapaper": false,
+    "vk": false,
+    "whatsapp": false,
+    "all": ["facebook", "twitter", "linkedin", "weibo", "instapaper"]
+  },
+  "fontsettings": {
+    "theme": "white",
+    "family": "sans",
+    "size": 2
+  },
+  "edit": {
+    "link": null,
+    "text": null
+  },
+  "history": {
+    "link": "https://github.com/bcb420-2027/General_course_prep/commit/master/04b-AI-policy.Rmd",
+    "text": null
+  },
+  "view": {
+    "link": "https://github.com/bcb420-2027/General_course_prep/blob/master/04b-AI-policy.Rmd",
+    "text": null
+  },
+  "download": ["BCB420_Computational_Systems_Biology_Unit1_Basic_prep.epub"],
+  "search": {
+    "engine": "fuse",
+    "options": null
+  },
+  "toc": {
+    "collapse": "subsection",
+    "scroll_highlight": true
+  },
+  "toolbar": {
+    "position": "fixed"
+  },
+  "new_session": false
+});
+});
+</script>
+
+</body>
+
+</html>
